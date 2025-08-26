@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Trophy Teacher</title>
+    <link rel="stylesheet" href="mainStyle.css">
+</head>
+<body>
+    <div id="app-container">
+        <div id="students-container">
+            <!-- Students will be dynamically added here -->
+        </div>
+        <div id="controls-container">
+            <button id="coronation-btn" class="control-btn">加冕</button>
+            <button id="leaderboard-btn" class="control-btn">大奖杯排行榜</button>
+        </div>
+    </div>
+
+    <!-- Audio element for the trophy sound -->
+    <!-- IMPORTANT: You need to provide a sound file 'trophy.mp3' in the 'assets' directory -->
+    <audio id="trophy-sound" src="./assets/trophy.mp3"></audio>
+
+    <script src="mainRenderer.js"></script>
+</body>
+</html>

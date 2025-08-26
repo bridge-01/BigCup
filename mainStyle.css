@@ -1,0 +1,123 @@
+/* Basic styles for the floating bar */
+body {
+    margin: 0;
+    padding: 10px;
+    overflow: hidden; /* Hide scrollbars */
+    -webkit-font-smoothing: antialiased;
+    height: 150px;
+    box-sizing: border-box;
+}
+
+/* This makes the entire window draggable */
+#app-container {
+    -webkit-app-region: drag;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+#students-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+#controls-container {
+    -webkit-app-region: no-drag;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 5px;
+}
+
+.control-btn {
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.control-btn:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.control-btn:disabled {
+    background-color: rgba(0, 0, 0, 0.2);
+    cursor: not-allowed;
+    color: #aaa;
+}
+
+
+.student-container {
+    -webkit-app-region: no-drag; /* Make student elements clickable */
+    position: relative; /* For crown positioning */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+    width: 80px; /* Fixed width for each student */
+}
+
+.student-container:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.student-container:active {
+    transform: scale(0.95);
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    background-color: #ddd;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: #333;
+    position: relative;
+}
+
+.crown {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.student-name {
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+    text-align: center;
+}
+
+.trophy-count {
+    color: #ffd700; /* Gold color */
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 4px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
